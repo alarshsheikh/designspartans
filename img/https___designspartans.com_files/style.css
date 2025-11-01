@@ -1,0 +1,29 @@
+body{
+    overflow-x: hidden;
+}
+.PURPULE{
+    color: #D23264;
+}
+.PURPULEb{
+    background-color: #D23264;
+}
+.bgimg{
+    background-image: url(img/bgt.webp);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    object-fit: cover;
+ 
+}
+
+.card{
+    transition: .3s ease;
+}
+.card:hover{
+    transform: translatey(10px);
+}
+.client_reviews{
+    background-image: url(img/reviews-bg.webp);
+    background-attachment: fixed;
+    object-fit: cover;
+    background-repeat: no-repeat;
+}

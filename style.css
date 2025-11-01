@@ -1,0 +1,143 @@
+html,
+body {
+    overflow-x: hidden;
+}
+
+.bgimg {
+    background-image: url(img/bgt.webp);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    object-fit: cover;
+}
+
+.client_reviews {
+    background-image: url(img/reviews-bg.webp);
+    background-attachment: fixed;
+    object-fit: cover;
+    background-repeat: no-repeat;
+}
+
+.contact-hero {
+    background-image: url(img/contact-hero.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 90vh;
+    position: relative;
+}
+
+.abhero {
+    background-image: url(img/section-img1.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 100px 0;
+}
+
+.logobg {
+    background-image: url(img/section-img1.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 100px 0;
+}
+
+.pricing-hero {
+    background-image: url(img/pricing-hero.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 100px 0;
+}
+
+.portfolio-here {
+    background-image: url(img/portfolio-hero.webp);
+    background-repeat: no-repeat;
+    height: 70vh;
+    background-size: cover;
+    background-position: center;
+    padding: 100px 0;
+}
+
+.contact-hero {
+    background-image: url(img/contact-us-hero.webp);
+    background-repeat: no-repeat;
+    height: 50vh;
+    background-size: cover;
+    background-position: center;
+    padding: 100px 0;
+}
+
+.blog-hero {
+    background-image: url(img/blog-hero-img.webp);
+    background-repeat: no-repeat;
+    height: 50vh;
+    background-size: cover;
+    background-position: center;
+    padding: 100px 0;
+}
+
+.banner-updated {
+    background-image: url(img/logo-banner-updated-1.webp);
+    background-repeat: no-repeat;
+    padding: 100px 0;
+}
+
+.banner-website {
+    background-image: url(img/image-1.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding: 100px 0;
+}
+
+.banner-social {
+    background-image: url(img/Web-Banner-Design-PSD.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding: 100px 0;
+}
+
+.card {
+    transition: .3s ease;
+}
+
+.card:hover {
+    transform: translatey(-10px);
+}
+
+.cdd {
+    box-shadow: 0 0 10px #0283C5;
+    transition: 0.3s ease-in-out;
+    height: 350px;
+}
+
+.cdd:hover {
+    box-shadow: 0 0 10px #D23264;
+}
+
+.PURPULE {
+    color: #D23264;
+}
+
+.PURPULEb {
+    background-color: #D23264;
+}
+
+.cb {
+    color: #0283C5;
+}
+
+.bgcb {
+    background-color: #0283C5;
+}
+
+.purple-shadow {
+    box-shadow: -15px 16px #0283C5;
+    transition: 0.3s ease-in-out;
+}
+
+.purple-shadow:hover {
+    box-shadow: none;
+}
